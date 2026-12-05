@@ -20,6 +20,6 @@ export const profile = {
 /** Stats strip. Set a value to '' to hide that stat. */
 export const stats = [
   { key: 'workflows', value: '280+' as string | '' },
-  { key: 'projects', value: '10' as string | '' },
+  { key: 'projects', value: '11' as string | '' },
   { key: 'domains', value: '4' as string | '' },
 ] as const

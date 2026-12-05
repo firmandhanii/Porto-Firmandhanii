@@ -9,6 +9,25 @@
 
   body {
     @apply m-0 bg-bg font-sans text-text-primary antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Tighter, more modern display type: headings sit closer and read as one unit */
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: #8b5cf6;
+    color: #ffffff;
   }
 
   #root {
@@ -37,11 +56,11 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3 font-medium text-white transition duration-200 hover:-translate-y-0.5 hover:bg-accent-hover hover:shadow-lg hover:shadow-accent/30 active:translate-y-0 motion-reduce:transition-none motion-reduce:hover:translate-y-0;
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 font-medium text-white shadow-lg shadow-accent/25 transition duration-200 hover:-translate-y-0.5 hover:bg-accent-hover hover:shadow-xl hover:shadow-accent/30 active:translate-y-0 motion-reduce:transition-none motion-reduce:hover:translate-y-0;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-bg-card/50 px-6 py-3 font-medium text-text-primary transition duration-200 hover:-translate-y-0.5 hover:border-accent hover:bg-bg-hover active:translate-y-0 motion-reduce:transition-none motion-reduce:hover:translate-y-0;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-bg-card/50 px-6 py-3 font-medium text-text-primary transition duration-200 hover:-translate-y-0.5 hover:border-accent hover:bg-bg-hover hover:shadow-lg hover:shadow-black/20 active:translate-y-0 motion-reduce:transition-none motion-reduce:hover:translate-y-0;
   }
 
   /* Horizontal gallery track: swipe/scroll without a visible scrollbar */

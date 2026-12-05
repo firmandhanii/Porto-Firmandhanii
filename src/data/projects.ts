@@ -38,6 +38,38 @@ export const projectImages = (id: string) => ({
 
 export const projects: Project[] = [
   {
+    id: 'askme',
+    title: 'ASKME — Memo Reminder',
+    tagline: {
+      en: 'Internal memo reminder for PT Askrindo — ASK (Askrindo) + ME (Memo), or simply "ask me"',
+      id: 'Pengingat memo internal PT Askrindo — ASK (Askrindo) + ME (Memo), atau "ask me"',
+    },
+    description: {
+      en: 'Internal memo reminder app for PT Askrindo\'s Technology Information unit. Staff upload memo PDFs — scanned pages are read with OCR — and the app extracts the memo number, subject, effective date and people involved, classifies the memo type, and reminds the team H-7, H-1 and on the effective day itself. Each memo has a task checklist, a PIC, and status tracking; there is also an analytics page, Google Calendar sync of effective dates, and an AI "Ask" chat that answers only from the uploaded memos, with an optional RAG mode over Askrindo\'s knowledge base. It runs on an internal server over Tailscale with admin/staff login — no public demo.',
+      id: 'Aplikasi pengingat memo internal untuk unit Technology Information PT Askrindo. Staf mengunggah PDF memo — halaman hasil scan dibaca dengan OCR — lalu aplikasi mengekstrak nomor memo, perihal, tanggal efektif dan orang yang terlibat, mengklasifikasikan jenis memo, dan mengingatkan tim pada H-7, H-1, dan hari-H. Setiap memo punya checklist tugas, PIC, dan pelacakan status; ada juga halaman analitik, sinkron Google Calendar untuk tanggal efektif, dan chat AI "Ask" yang menjawab hanya dari memo yang diunggah, dengan mode RAG opsional ke knowledge base Askrindo. Berjalan di server internal via Tailscale dengan login admin/staff — tanpa demo publik.',
+    },
+    category: 'Web',
+    techStack: ['Python', 'Flask', 'SQLite', 'Waitress', 'Tesseract OCR', 'Google Calendar'],
+    caseStudy: {
+      problem: {
+        en: 'Memo deadlines — retirements, resignations, mutations, long leave — were tracked by hand, so effective dates could pass unnoticed and follow-up work had no single place to live.',
+        id: 'Tenggat memo — pensiun, resign, mutasi, cuti panjang — dilacak secara manual, sehingga tanggal efektif bisa terlewat tanpa disadari dan tindak lanjutnya tidak punya satu tempat yang jelas.',
+      },
+      solution: {
+        en: 'One internal app: upload a memo PDF, let the parser extract its metadata and classify it, then get automatic reminders H-7, H-1 and on the day itself, with a per-memo checklist, PIC, and status that the whole unit can see.',
+        id: 'Satu aplikasi internal: unggah PDF memo, biarkan parser mengekstrak metadata dan mengklasifikasikannya, lalu terima pengingat otomatis H-7, H-1, dan hari-H, dengan checklist, PIC, dan status per memo yang bisa dilihat seluruh unit.',
+      },
+      architecture: {
+        en: ['Flask app served by Waitress on an internal server (port 5056), SQLite database (WAL mode)', 'PDF text via pypdf/pdfplumber; scanned pages and images read with Tesseract OCR (Indonesian + English, 300 DPI)', 'Reminders computed from the effective date (H-7, H-1, Hari-H by default, custom schedules per memo); a scheduler runs every 15 minutes and sends each due reminder once, at 07:00 WIB', 'AI Ask: an LLM (model MyASK via the internal 9Router gateway) answers only from memo data, with [M#] citations; optional RAG mode searches Askrindo\'s knowledge base via MCP', 'Google Calendar sync reconciles effective dates into all-day events every 15 minutes (only when configured); login with admin/staff roles, bcrypt passwords, 8-hour sessions and CSRF protection'],
+        id: ['Aplikasi Flask disajikan Waitress di server internal (port 5056), database SQLite (mode WAL)', 'Teks PDF via pypdf/pdfplumber; halaman hasil scan dan gambar dibaca dengan Tesseract OCR (Indonesia + Inggris, 300 DPI)', 'Pengingat dihitung dari tanggal efektif (bawaan H-7, H-1, Hari-H, bisa diubah per memo); scheduler berjalan tiap 15 menit dan mengirim tiap pengingat yang jatuh tempo sekali, pukul 07:00 WIB', 'AI Ask: LLM (model MyASK via gateway 9Router internal) menjawab hanya dari data memo, dengan rujukan [M#]; mode RAG opsional mencari di knowledge base Askrindo via MCP', 'Sinkron Google Calendar merekonsiliasi tanggal efektif menjadi acara sehari penuh tiap 15 menit (hanya bila dikonfigurasi); login peran admin/staff, password bcrypt, sesi 8 jam, dan proteksi CSRF'],
+      },
+      results: {
+        en: ['Runs in production on Askrindo\'s internal server for the Technology Information unit, serving reminders H-7, H-1 and on the effective day.', 'Internal app with login — no public demo or public repository; no time-saving figures are claimed.'],
+        id: ['Berjalan produksi di server internal Askrindo untuk unit Technology Information, melayani pengingat H-7, H-1, dan hari-H.', 'Aplikasi internal dengan login — tanpa demo publik atau repositori publik; tidak mengklaim angka penghematan waktu.'],
+      },
+    },
+  },
+  {
     id: 'enterprise-rag',
     title: 'Enterprise RAG & MCP Gateway',
     tagline: {

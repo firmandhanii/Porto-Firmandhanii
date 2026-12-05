@@ -81,7 +81,7 @@ const en = {
   projects: {
     eyebrow: 'Selected work',
     heading: 'Featured Projects',
-    subheading: 'Ten key projects spanning AI, automation, trading, and product engineering.',
+    subheading: 'Eleven key projects spanning AI, automation, trading, and product engineering.',
     all: 'All',
     viewCaseStudy: 'View case study',
     closeCaseStudy: 'Close case study',
@@ -192,7 +192,7 @@ const id: typeof en = {
   projects: {
     eyebrow: 'Karya pilihan',
     heading: 'Proyek Unggulan',
-    subheading: 'Sepuluh proyek utama yang mencakup AI, otomasi, trading, dan product engineering.',
+    subheading: 'Sebelas proyek utama yang mencakup AI, otomasi, trading, dan product engineering.',
     all: 'Semua',
     viewCaseStudy: 'Lihat studi kasus',
     closeCaseStudy: 'Tutup studi kasus',

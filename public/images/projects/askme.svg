@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="gaskme" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E4F86" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0.30"/>
+    </linearGradient>
+    <radialGradient id="raskme" cx="0.5" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#2E9BFF" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#2E9BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gdoc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1565D8"/>
+      <stop offset="0.55" stop-color="#0E7FB8"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="gbell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D7FE0"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="gline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1565D8"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0B0B14"/>
+  <rect width="1200" height="800" fill="url(#gaskme)"/>
+  <rect width="1200" height="800" fill="url(#raskme)"/>
+  <g fill="#2E9BFF" fill-opacity="0.16">
+    <circle cx="90" cy="90" r="4"/><circle cx="150" cy="90" r="4"/><circle cx="210" cy="90" r="4"/>
+    <circle cx="90" cy="140" r="4"/><circle cx="150" cy="140" r="4"/><circle cx="210" cy="140" r="4"/>
+    <circle cx="1010" cy="640" r="4"/><circle cx="1070" cy="640" r="4"/><circle cx="1130" cy="640" r="4"/>
+    <circle cx="1010" cy="690" r="4"/><circle cx="1070" cy="690" r="4"/><circle cx="1130" cy="690" r="4"/>
+  </g>
+  <!-- memo document with folded corner, following the ASKME logo -->
+  <g>
+    <path d="M460 230 h210 l90 90 v220 a28 28 0 0 1 -28 28 h-272 a28 28 0 0 1 -28 -28 v-282 a28 28 0 0 1 28 -28 z" fill="#F8FAFC"/>
+    <path d="M670 230 l90 90 h-62 a28 28 0 0 1 -28 -28 z" fill="#14B8A6" fill-opacity="0.85"/>
+    <path d="M460 230 h210 l90 90 v220 a28 28 0 0 1 -28 28 h-272 a28 28 0 0 1 -28 -28 v-282 a28 28 0 0 1 28 -28 z" fill="none" stroke="url(#gdoc)" stroke-width="6"/>
+    <rect x="492" y="330" width="216" height="16" rx="8" fill="url(#gline)"/>
+    <rect x="492" y="368" width="176" height="16" rx="8" fill="url(#gline)" fill-opacity="0.75"/>
+    <rect x="492" y="406" width="216" height="16" rx="8" fill="url(#gline)" fill-opacity="0.75"/>
+    <rect x="492" y="444" width="140" height="16" rx="8" fill="url(#gline)" fill-opacity="0.55"/>
+    <!-- reminder chips: H-7, H-1, Hari-H -->
+    <g font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+      <rect x="492" y="492" width="64" height="36" rx="18" fill="#1565D8"/>
+      <text x="524" y="517" fill="#FFFFFF">H-7</text>
+      <rect x="568" y="492" width="64" height="36" rx="18" fill="#0E7FB8"/>
+      <text x="600" y="517" fill="#FFFFFF">H-1</text>
+      <rect x="644" y="492" width="86" height="36" rx="18" fill="#14B8A6"/>
+      <text x="687" y="517" fill="#FFFFFF">Hari-H</text>
+    </g>
+  </g>
+  <!-- reminder bell overlapping the top of the document -->
+  <g>
+    <circle cx="596" cy="148" r="16" fill="none" stroke="url(#gbell)" stroke-width="10"/>
+    <path d="M596 168 c-48 0 -76 38 -76 86 l-13 48 h178 l-13 -48 c0 -48 -28 -86 -76 -86 z" fill="url(#gbell)"/>
+    <circle cx="596" cy="322" r="18" fill="url(#gbell)"/>
+  </g>
+  <!-- side cards: dashboard + calendar, echoing the app -->
+  <g>
+    <rect x="830" y="220" width="250" height="110" rx="20" fill="#151527" stroke="#2E9BFF" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="854" y="246" width="150" height="10" rx="5" fill="#E5E7EB" fill-opacity="0.85"/>
+    <rect x="854" y="272" width="110" height="10" rx="5" fill="#E5E7EB" fill-opacity="0.5"/>
+    <rect x="854" y="298" width="70" height="10" rx="5" fill="#14B8A6" fill-opacity="0.8"/>
+    <rect x="830" y="360" width="250" height="110" rx="20" fill="#151527" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="2"/>
+    <circle cx="862" cy="392" r="10" fill="#14B8A6"/>
+    <rect x="884" y="386" width="150" height="10" rx="5" fill="#E5E7EB" fill-opacity="0.85"/>
+    <circle cx="862" cy="428" r="10" fill="#2E9BFF" fill-opacity="0.6"/>
+    <rect x="884" y="422" width="110" height="10" rx="5" fill="#E5E7EB" fill-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="120" y="220" width="250" height="110" rx="20" fill="#151527" stroke="#1565D8" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="144" y="246" width="150" height="10" rx="5" fill="#E5E7EB" fill-opacity="0.85"/>
+    <rect x="144" y="272" width="110" height="10" rx="5" fill="#E5E7EB" fill-opacity="0.5"/>
+    <rect x="144" y="298" width="70" height="10" rx="5" fill="#1565D8" fill-opacity="0.8"/>
+    <rect x="120" y="360" width="250" height="110" rx="20" fill="#151527" stroke="#2E9BFF" stroke-opacity="0.55" stroke-width="2"/>
+    <circle cx="152" cy="392" r="10" fill="#14B8A6"/>
+    <rect x="174" y="386" width="150" height="10" rx="5" fill="#E5E7EB" fill-opacity="0.85"/>
+    <circle cx="152" cy="428" r="10" fill="#1565D8" fill-opacity="0.7"/>
+    <rect x="174" y="422" width="110" height="10" rx="5" fill="#E5E7EB" fill-opacity="0.5"/>
+  </g>
+  <rect x="480" y="668" width="240" height="6" rx="3" fill="url(#gline)"/>
+  <text x="600" y="730" text-anchor="middle" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">ASKME — Memo Reminder</text>
+</svg>

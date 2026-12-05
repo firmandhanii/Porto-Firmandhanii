@@ -19,9 +19,9 @@ const Services = () => {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {services.map((service, i) => (
             <Reveal key={service.id} delay={i * 0.08}>
-              <article className="flex h-full flex-col rounded-xl border border-line bg-bg-card/60 p-6 transition-colors hover:border-accent/60">
+              <article className="flex h-full flex-col rounded-2xl border border-line bg-bg-card/60 p-6 transition-all duration-200 hover:-translate-y-1 hover:border-accent/60 hover:shadow-xl hover:shadow-accent/10 motion-reduce:transition-none motion-reduce:hover:translate-y-0">
                 <h3 className="mb-2 text-lg font-semibold text-text-primary">{l(service.title)}</h3>
-                <p className="mb-4 flex-1 text-sm leading-6 text-text-secondary">{l(service.description)}</p>
+                <p className="mb-4 text-sm leading-6 text-text-secondary">{l(service.description)}</p>
 
                 <ul className="mb-5 space-y-1.5">
                   {l(service.features).map((feature) => (
@@ -33,7 +33,7 @@ const Services = () => {
                 </ul>
 
                 {service.tiers ? (
-                  <div className="overflow-hidden rounded-lg border border-line">
+                  <div className="mt-auto overflow-hidden rounded-lg border border-line">
                     {service.tiers.map((tier, j) => (
                       <div
                         key={tier.name}
@@ -52,7 +52,7 @@ const Services = () => {
                     </p>
                   </div>
                 ) : (
-                  <p className="rounded-lg border border-line bg-bg px-4 py-3 text-center text-sm font-semibold text-accent-soft">
+                  <p className="mt-auto rounded-lg border border-line bg-bg px-4 py-3 text-center text-sm font-semibold text-accent-soft">
                     {t.services.quote}
                   </p>
                 )}

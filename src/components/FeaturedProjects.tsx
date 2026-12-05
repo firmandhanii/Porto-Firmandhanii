@@ -33,7 +33,7 @@ const ProjectCard = ({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.5, delay: Math.min(index, 3) * 0.06, ease: 'easeOut' }}
-      className="group flex w-[82vw] max-w-[420px] shrink-0 snap-start flex-col overflow-hidden rounded-xl border border-line bg-bg-card transition-colors duration-[160ms] hover:border-accent/70 hover:shadow-lg hover:shadow-accent/10 sm:w-[400px] motion-reduce:transition-none"
+      className="group flex w-[82vw] max-w-[420px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-line bg-bg-card transition-all duration-[160ms] hover:-translate-y-1 hover:border-accent/70 hover:shadow-xl hover:shadow-accent/10 sm:w-[400px] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
     >
       <button
         type="button"
