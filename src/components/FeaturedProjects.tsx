@@ -88,7 +88,7 @@ const ProjectCard = ({
 
         <h3 className="mb-1 text-xl font-bold text-text-primary">{project.title}</h3>
         <p className="mb-3 text-sm text-accent-soft">{l(project.tagline)}</p>
-        <p className="mb-5 flex-1 text-sm leading-6 text-text-secondary">{l(project.description)}</p>
+        <p className="mb-5 line-clamp-5 flex-1 text-sm leading-6 text-text-secondary">{l(project.description)}</p>
 
         <div className="mb-5 flex flex-wrap gap-2">
           {project.techStack.slice(0, 4).map((tech) => (
